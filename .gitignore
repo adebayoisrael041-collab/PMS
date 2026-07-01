@@ -1,0 +1,24 @@
+# Compiled binaries
+*.o
+*.a
+*.so
+parking_system
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated data
+parking_data.json
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directory
+build/
+dist/
